@@ -16,7 +16,6 @@ Read the docs hosted [here](https://www.5paisa.com/developerapi/overview)
 -   Order placement, modification and cancellation
 -   Fetching user info including holdings, positions, margin and order book.
 -   Fetching live market streaming.
--   Placing, modifying and deleting Bracket Order.
 -   Fetching order status and trade information.
 -   Getting live data streaming using websockets.
 
@@ -183,16 +182,6 @@ client.modify_order(ExchOrderID="1100000017861430", Qty=2,Price=261)
 
 ```py
 client.cancel_order(exch_order_id="1100000017795041")
-```
-```py
-cancel_bulk=[
-            {
-                "ExchOrderID": "<Exchange Order ID 1>"
-            },
-            {
-                "ExchOrderID": "<Exchange Order ID 2>"
-            },
-client.cancel_bulk_order(cancel_bulk)
 ```
 
 #### Order Margin Calculation
